@@ -1,0 +1,345 @@
+// https://api-web.samokat.ru/v2/carts/00000000-0000-0000-0000-000000000000
+{
+  "status": "ACTUAL",
+  "cart": {
+    "cartId": "00000000-0000-0000-0000-000000000000",
+    "version": 58,
+    "totalPrice": 149800,
+    "products": [
+      {
+        "productId": "0099327d-83e4-11f0-a5cb-7cc255b74513",
+        "product": {
+          "uuid": "0099327d-83e4-11f0-a5cb-7cc255b74513",
+          "name": "Квашеная капуста Самокат, Классическая, без сахара, 240 г",
+          "media": [
+            {
+              "type": "IMAGE",
+              "url": "https://damcdn.samokat.ru/dam-storage-ext-env-prod/2025/11/71938159-71a2-4064-beff-37d84371f942"
+            }
+          ],
+          "prices": {
+            "current": 12900,
+            "pickup": 12900,
+            "metaInfo": "-1"
+          },
+          "specification": "400.0 г",
+          "highlights": [
+            "Традиционный рецепт",
+            "Без сахара, уксуса и консервантов",
+            "Заквашивается на пробиотиках",
+            "Порезана на крупные кусочки"
+          ],
+          "attributes": {
+            "weight": "400",
+            "kilocalories": "20.0",
+            "protein": "1.5",
+            "fats": "0.1",
+            "carbohydrates": "3.5",
+            "ingredients": "Капуста белокочанная, вода питьевая, морковь, соль, стартовая культура молочнокислых бактерий",
+            "shelfLife": "60.0",
+            "storageConditions": "При температуре от +1°C до +6°C",
+            "country": "Россия",
+            "brand": "Самокат",
+            "returnAllowed": "true",
+            "netContentUnit": "G"
+          },
+          "quantity": 10,
+          "isMatrix": true,
+          "slug": "kvashenaya-kapusta-samokat-klassicheskaya-bez-sakhara-240-g",
+          "rating": {
+            "average": 4.3,
+            "count": 340
+          }
+        },
+        "price": 12900,
+        "totalPrice": 12900,
+        "totalDiscountAmount": 12900,
+        "type": "PRODUCT",
+        "quantity": 1,
+        "promotions": [],
+        "selectStatus": "NOT_SELECTABLE"
+      },
+      {
+        "productId": "5157e65e-40e7-11ee-b10a-08c0eb31fffb",
+        "product": {
+          "uuid": "5157e65e-40e7-11ee-b10a-08c0eb31fffb",
+          "name": "Каша Дружба Creative Kitchen, из пшена и риса, 250 г",
+          "media": [
+            {
+              "type": "IMAGE",
+              "url": "https://damcdn.samokat.ru/dam-storage-ext-env-prod/2026/04/7c649636-34ba-4759-89aa-01bf6c7664af"
+            }
+          ],
+          "prices": {
+            "current": 17200,
+            "pickup": 17200,
+            "metaInfo": "-1"
+          },
+          "specification": "250.0 г",
+          "attributes": {
+            "weight": "250",
+            "kilocalories": "105.5",
+            "protein": "3.5",
+            "fats": "3.5",
+            "carbohydrates": "15.0",
+            "ingredients": "Молоко питьевое пастеризованное м.д.ж. 3,2% (молоко цельное, молоко обезжиренное), крупа пшено шлифованное, крупа рисовая шлифованная, сахар, масло сливочное м.д.ж. 82,5% (пастеризованные сливки), соль пищевая",
+            "shelfLife": "7.0",
+            "storageConditions": "При температуре от +2°C до +6°C",
+            "country": "Россия",
+            "brand": "Creative Kitchen",
+            "returnAllowed": "true",
+            "netContentUnit": "G"
+          },
+          "quantity": 1,
+          "isMatrix": true,
+          "slug": "kasha-druzhba-creative-kitchen-iz-pshena-i-risa-250-g",
+          "rating": {
+            "average": 4.7,
+            "count": 196
+          }
+        },
+        "price": 17200,
+        "totalPrice": 17200,
+        "totalDiscountAmount": 17200,
+        "type": "PRODUCT",
+        "quantity": 1,
+        "promotions": [],
+        "selectStatus": "NOT_SELECTABLE"
+      },
+      {
+        "productId": "f9684112-1ac1-11f0-aa25-be3af2b6059f",
+        "product": {
+          "uuid": "f9684112-1ac1-11f0-aa25-be3af2b6059f",
+          "name": "Омлет Creative Kitchen, с индейкой, 135 г",
+          "media": [
+            {
+              "type": "IMAGE",
+              "url": "https://cm.samokat.ru/processed/m/product_card/e4a15f87-b284-4369-a46d-90be3ffe33f3.jpg"
+            }
+          ],
+          "prices": {
+            "current": 28500,
+            "pickup": 28500,
+            "metaInfo": "-1"
+          },
+          "specification": "135.0 г",
+          "attributes": {
+            "weight": "135",
+            "kilocalories": "153.0",
+            "protein": "9.2",
+            "fats": "11.4",
+            "carbohydrates": "3.4",
+            "ingredients": "Меланж яичный жидкий, мясо индеек — филе грудки, молоко питьевое, лук репчатый свежий, шпинат замороженный, сыр плавленый (сыр полутвёрдый (молоко пастеризованное, молочнокислые мезофильные бактерии, молокосвёртывающий ферментный препарат животного происхождения, соль пищевая, уплотнитель хлорид кальция), сливки пастеризованные с м.д.ж. 40%, масло сливочное с м.д.ж. 82,5%, вода питьевая, эмульгатор цитрат натрия), масло подсолнечное рафинированное дезодорированное, крахмал кукурузный, масло сливочное, пищевая смесь (глюкоза, волокна подорожника, сахар, соль пищевая), соль пищевая, чеснок свежий, пищевая смесь (майоран, перец белый, тмин, паприка сладкая, чеснок), перец чёрный молотый. Возможно попадание косточки",
+            "shelfLife": "7.0",
+            "storageConditions": "При температуре от +4°C до +6°C",
+            "country": "Россия",
+            "brand": "Creative Kitchen",
+            "returnAllowed": "true",
+            "netContentUnit": "G"
+          },
+          "quantity": 2,
+          "isMatrix": true,
+          "slug": "omlet-creative-kitchen-s-indeykoy-135-g",
+          "rating": {
+            "average": 4.4,
+            "count": 43
+          }
+        },
+        "price": 28500,
+        "totalPrice": 28500,
+        "totalDiscountAmount": 28500,
+        "type": "PRODUCT",
+        "quantity": 1,
+        "promotions": [],
+        "selectStatus": "NOT_SELECTABLE"
+      },
+      {
+        "productId": "87aa39d5-bfe3-11f0-9bb2-be3af2b6059f",
+        "product": {
+          "uuid": "87aa39d5-bfe3-11f0-9bb2-be3af2b6059f",
+          "name": "Уха Архангельская Самокат х Шеф Емельяненко, сливочная с форелью, 300 г",
+          "media": [
+            {
+              "type": "IMAGE",
+              "url": "https://damcdn.samokat.ru/dam-storage-ext-env-prod/2025/11/172fc4b1-e8bb-486d-85d6-61f99d8f8bb4"
+            }
+          ],
+          "prices": {
+            "current": 38900,
+            "pickup": 38900,
+            "metaInfo": "-1"
+          },
+          "specification": "300.0 г",
+          "highlights": [
+            "Рецепт от Василия Емельяненко",
+            "Сытная и наваристая",
+            "С форелью и минтаем горячего копчения",
+            "Сливочно-копчёный вкус"
+          ],
+          "attributes": {
+            "weight": "300",
+            "kilocalories": "74.4",
+            "protein": "7.0",
+            "fats": "4.0",
+            "carbohydrates": "2.6",
+            "ingredients": "Бульон рыбный жидкий процеженный (вода питьевая, филе минтая без кожи без кости мороженое, лук репчатый свежий, укроп свежий, комплексная пищевая добавка Рыбный бульон (соль, мальтодекстрин, усилители вкуса и аромата: глутамат натрия 1-замещённый, 5'-гуанилат натрия 2-замещённый, 5'-инозинат натрия 2-замещённый; крахмал кукурузный, растительный жир, соевый соус сухой (соевые бобы, пшеница), треска, овощи и пряности (лук, пажитник, белый перец, лавровый лист), сахар, ароматизатор, экстракт куркумы, краситель сахарный колер III), филе-кусочки минтая горячего копчения (филе минтая без кожи без кости мороженое), филе-кусочки форели радужной отварной на пару (форель радужная мороженая потрошёная без головы), картофель свежий, сливки питьевые ультрапастеризованные, филе-кусочки минтая отварного (филе минтая без кожи без кости мороженое), лук репчатый свежий, морковь столовая свежая, масло подсолнечное рафинированное дезодорированное, соль, водоросли морские сушёные (ламинария японская), укроп свежий, соус со вкусом анчоуса (экстракт анчоуса, соль, сахар), чеснок свежий, перец чёрный молотый",
+            "shelfLife": "7.0",
+            "storageConditions": "При температуре от +2°C до +6°C",
+            "country": "Россия",
+            "brand": "Самокат;Шеф Емельяненко",
+            "returnAllowed": "true",
+            "netContentUnit": "G"
+          },
+          "promoMarkup": {
+            "badge": {
+              "text": "Блюдо от шефа",
+              "color": "#00B749"
+            }
+          },
+          "quantity": 1,
+          "isMatrix": true,
+          "slug": "ukha-arkhangelskaya-samokat-kh-shef-emelyanenko-slivochnaya-s-forelyu-300-g",
+          "rating": {
+            "average": 4.6,
+            "count": 392
+          }
+        },
+        "price": 38900,
+        "totalPrice": 38900,
+        "totalDiscountAmount": 38900,
+        "type": "PRODUCT",
+        "quantity": 1,
+        "promotions": [],
+        "selectStatus": "NOT_SELECTABLE"
+      },
+      {
+        "productId": "a9b80cd2-25c1-11f0-aa25-be3af2b6059f",
+        "product": {
+          "uuid": "a9b80cd2-25c1-11f0-aa25-be3af2b6059f",
+          "name": "Куриная котлета Самокат, с гречкой и грибами, 250 г",
+          "media": [
+            {
+              "type": "IMAGE",
+              "url": "https://damcdn.samokat.ru/dam-storage-ext-env-prod/2025/10/a186adb1-bcfd-4692-b855-cd675f621aec"
+            }
+          ],
+          "prices": {
+            "current": 24900,
+            "pickup": 24900,
+            "metaInfo": "-1"
+          },
+          "specification": "250.0 г",
+          "attributes": {
+            "weight": "250",
+            "kilocalories": "200.0",
+            "protein": "10.3",
+            "fats": "10.4",
+            "carbohydrates": "16.80",
+            "ingredients": "Гарнир (вода питьевая, грибы шампиньоны резаные быстрозамороженные, крупа гречневая ядрица, лук свежий, перец красный сладкий быстрозамороженный, масло подсолнечное рафинированное, петрушка свежая, бульон сухой грибной (соль, мальтодекстрин, усилители вкуса и аромата: глутамат натрия 1-замещённый, 5'-рибонуклеотиды натрия 2-замещённые, сахар, крахмал кукурузный, ароматизаторы, масло подсолнечное рафинированное, шампиньоны сушёные, краситель сахарный колер IV, антиокислитель лимонная кислота), соль, перец чёрный молотый), котлета рубленая формованная (филе грудки кур замороженное, лук свежий, питьевое молоко ультрапастеризованное, тостовый хлеб (мука пшеничная хлебопекарная высшего сорта, вода питьевая, комплексная пищевая добавка (пудра сахарная, клейковина пшеничная, соль, эмульгатор стеароил-2-лактилат натрия, мука соевая, солод пшеничный, антиокислитель аскорбиновая кислота, маргарин (растительные масла, вода питьевая, эмульгаторы (моно- и диглицериды жирных кислот, эфиры полиглицерина и жирных кислот), соль, ароматизатор, краситель каротины, регулятор кислотности лимонная кислота), дрожжи хлебопекарные сухие, сахар, комплексная пищевая добавка (мука пшеничная, консервант пропионат кальция, эмульгатор моно- и диглицериды жирных кислот, мука соевая, ферменты микробного происхождения), соль), майонез (подсолнечное и оливковое масла рафинированные, вода питьевая, сахар, яичный желток, соль, лимонный сок, горчичное масло рафинированное, уксусная кислота пищевая), масло подсолнечное рафинированное, мука пшеничная высшего сорта, соль, перец чёрный молотый, консервант сорбат калия",
+            "shelfLife": "7.0",
+            "storageConditions": "При температуре от +2°C до +6°C",
+            "country": "Россия",
+            "brand": "Самокат",
+            "returnAllowed": "true",
+            "netContentUnit": "G"
+          },
+          "quantity": 3,
+          "hasCombo": true,
+          "isMatrix": false,
+          "slug": "kurinaya-kotleta-samokat-s-grechkoy-i-gribami-250-g",
+          "rating": {
+            "average": 4.6,
+            "count": 306
+          }
+        },
+        "price": 24900,
+        "totalPrice": 49800,
+        "totalDiscountAmount": 49800,
+        "type": "PRODUCT",
+        "quantity": 2,
+        "promotions": [],
+        "selectStatus": "NOT_SELECTABLE"
+      }
+    ],
+    "loyalty": [
+      {
+        "participationStatus": "ACTIVE",
+        "type": "SberLoyalty",
+        "spendBonus": 0,
+        "addBonus": 0,
+        "balance": -1,
+        "promotions": {
+          "cartCashback": {
+            "name": "cartCashback",
+            "title": {
+              "template": "Оплатите заказ от 700 ₽ картой «Мир» Сбера. Начислим 20% бонусами, максимум 300 бонусов. За этот заказ: 294 бонуса Спасибо"
+            },
+            "bannerIcon": {
+              "url": "https://showcase-image.samokat.ru/loyalty/mir.png",
+              "type": "MIR_LOGO"
+            },
+            "button": {
+              "link": ""
+            },
+            "promoDetails": {
+              "header": {
+                "title": {
+                  "template": "+294 {0}",
+                  "values": {
+                    "imageUrl": "https://showcase-image.samokat.ru/ReactNative/spasibo_white.png"
+                  }
+                }
+              },
+              "body": {
+                "title": "Чтобы получить бонусы, выполните условия акции",
+                "description": "Обновите приложение",
+                "conditions": {
+                  "text": "Все условия",
+                  "url": "https://terms.samokat.ru/promo/nspk_april_2026.pdf"
+                },
+                "checklist": [
+                  {
+                    "conditionType": "SBER_AUTH",
+                    "isConditionMet": false,
+                    "conditionText": "Войдите по Сбер ID и зарегистрируйтесь в программе СберСпасибо",
+                    "action": "SPASIBO_ACCEPTANCE"
+                  },
+                  {
+                    "conditionType": "MIN_ORDER_SUM",
+                    "isConditionMet": true,
+                    "conditionText": "Соберите корзину на 700 рублей"
+                  },
+                  {
+                    "conditionType": "PAYMENT_TYPE",
+                    "isConditionMet": false,
+                    "conditionText": "Выберите карту «Мир» Сбера для оплаты",
+                    "action": "SELECT_PAYMENT_TYPE"
+                  }
+                ]
+              },
+              "buttons": []
+            }
+          }
+        }
+      }
+    ],
+    "subscription": {
+      "subTitle": "Начисляем больше бонусов с подпиской.\nСколько — зависит от суммы заказа"
+    },
+    "discountsAvailable": true,
+    "replacementProducts": {},
+    "replacementProductsEmbedded": {},
+    "changesBannerInfo": [],
+    "promotionsCount": 5,
+    "services": [
+      {
+        "id": "6d25502f-b9ad-11e9-bb93-ac1f6b6e023e",
+        "name": "Упаковка заказа",
+        "type": "PACKING",
+        "totalPrice": 2500,
+        "vat": 22
+      }
+    ],
+    "acceptingNightOnClickOrders": false
+  }
+}

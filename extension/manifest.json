@@ -1,0 +1,26 @@
+{
+  "manifest_version": 3,
+  "name": "Samokat Calorie Counter",
+  "version": "1.0.0",
+  "description": "Считает суммарную калорийность и БЖУ корзины Самоката и показывает виджет прямо на странице.",
+  "permissions": ["storage"],
+  "host_permissions": [
+    "https://*.samokat.ru/*"
+  ],
+  "content_scripts": [
+    {
+      "matches": ["https://*.samokat.ru/*"],
+      "js": ["interceptor.js"],
+      "run_at": "document_start",
+      "world": "MAIN",
+      "all_frames": false
+    },
+    {
+      "matches": ["https://*.samokat.ru/*"],
+      "js": ["content.js"],
+      "css": ["widget.css"],
+      "run_at": "document_start",
+      "all_frames": false
+    }
+  ]
+}

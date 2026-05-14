@@ -1,0 +1,41 @@
+# JetBrains IDE
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# Claude Code local overrides
+.claude/settings.local.json
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Logs / temp
+*.log
+*.tmp
+*.bak
+
+# Build artefacts / распакованные архивы
+samokat-backup-*.zip
+*.crx
+*.pem
+
+# Рабочие черновики/скриншоты, не для публикации
+newPravki/
+# Дефолтный путь сохранения скриншотов в эту папку — не коммитим
+/img.png
+
+# Node (на случай будущей сборки)
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+.pnpm-debug.log*
+
+# Env
+.env
+.env.local
+.env.*.local
